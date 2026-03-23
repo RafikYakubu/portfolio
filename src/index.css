@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.font-elegant {
+  font-family: 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
